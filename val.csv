@@ -1,0 +1,151 @@
+sample_id,patient_id,aphasia_type,severity,context,emotion_label,error_type,fragmented_utterance,reference_utterance
+U0748,P198,Broca,mild,school,tired,dysfluency,doctor told rest,The doctor told me to rest
+U0058,P042,Broca,mild,medicine,happy,semantic,not feeling good today,I am not feeling good today
+U0524,P153,Conduction,severe,therapy,tired,morphological,need help breakfast,I need help with breakfast
+U0620,P100,Anomic,severe,shopping,happy,dysfluency,speech better before,My speech is better than before
+U0618,P002,Conduction,severe,travel,tired,word_finding,cannot {error} remember word,I cannot remember the word
+U0326,P103,Wernicke,moderate,medicine,frustrated,phonological,speech {error} better before,My speech is better than before
+U0503,P121,Wernicke,mild,hospital,frustrated,neologism,cannot remember word,I cannot remember the word
+U0753,P117,Global,moderate,food,confused,word_finding,speech better before,My speech is better than before
+U0404,P164,Wernicke,severe,medicine,frustrated,phonological,want {error} go market,I want to go to the market
+U0525,P112,Wernicke,mild,shopping,confused,phonological,wife {error} come hospital tomorrow,My wife will come to the hospital tomorrow
+U0876,P012,Wernicke,mild,family,confused,neologism,want drink water,I want to drink water
+U0688,P156,Conduction,severe,therapy,tired,morphological,going {error} therapy today,I am going to therapy today
+U0694,P108,Conduction,mild,travel,happy,phonological,want drink water,I want to drink water
+U0730,P084,Wernicke,severe,school,frustrated,dysfluency,want drink water,I want to drink water
+U0552,P102,Wernicke,moderate,travel,tired,phonological,speech better before,My speech is better than before
+U0086,P070,Anomic,severe,shopping,confused,morphological,doctor {error} told rest,The doctor told me to rest
+U0859,P014,Conduction,moderate,therapy,neutral,neologism,doctor {error} told rest,The doctor told me to rest
+U0201,P097,Anomic,moderate,medicine,tired,morphological,doctor {error} told rest,The doctor told me to rest
+U0285,P113,Anomic,severe,therapy,anxious,morphological,doctor told rest,The doctor told me to rest
+U0228,P172,Global,mild,shopping,tired,word_finding,read paragraph make sentence,I read the paragraph and made a sentence
+U0989,P121,Conduction,mild,family,tired,morphological,need {error} help breakfast,I need help with breakfast
+U0995,P119,Wernicke,mild,medicine,happy,phonological,call son evening,Please call my son in the evening
+U0200,P145,Broca,mild,food,frustrated,morphological,speech {error} better before,My speech is better than before
+U0657,P037,Global,moderate,food,tired,phonological,Need {error} medicine forgot morning,I forgot to take my medicine this morning
+U0623,P180,Global,severe,family,frustrated,neologism,cannot remember word,I cannot remember the word
+U0951,P197,Anomic,moderate,therapy,neutral,word_finding,doctor told rest,The doctor told me to rest
+U0831,P066,Broca,severe,school,frustrated,morphological,want go market,I want to go to the market
+U0095,P007,Conduction,moderate,family,neutral,neologism,want go market,I want to go to the market
+U0366,P044,Global,moderate,therapy,tired,neologism,read {error} paragraph make sentence,I read the paragraph and made a sentence
+U0457,P127,Global,mild,food,neutral,phonological,doctor {error} told rest,The doctor told me to rest
+U0226,P086,Anomic,moderate,shopping,frustrated,dysfluency,Need medicine forgot morning,I forgot to take my medicine this morning
+U0633,P058,Anomic,severe,food,confused,word_finding,want go market,I want to go to the market
+U0412,P028,Wernicke,severe,therapy,tired,semantic,speech better before,My speech is better than before
+U0996,P149,Global,mild,shopping,neutral,dysfluency,feel tired walking,I feel tired after walking
+U0316,P026,Broca,severe,therapy,neutral,neologism,doctor told rest,The doctor told me to rest
+U0790,P107,Broca,severe,school,tired,neologism,he ball again,He kicked the ball again
+U0565,P183,Conduction,severe,medicine,tired,word_finding,feel tired walking,I feel tired after walking
+U0890,P002,Global,mild,medicine,happy,phonological,call son evening,Please call my son in the evening
+U0143,P196,Anomic,mild,family,tired,morphological,cannot remember word,I cannot remember the word
+U0939,P165,Conduction,moderate,travel,anxious,phonological,call {error} son evening,Please call my son in the evening
+U0491,P077,Conduction,moderate,food,confused,semantic,call {error} son evening,Please call my son in the evening
+U0116,P148,Wernicke,severe,school,neutral,word_finding,speech {error} better before,My speech is better than before
+U0706,P017,Global,mild,shopping,happy,semantic,call {error} son evening,Please call my son in the evening
+U0347,P113,Broca,mild,food,anxious,dysfluency,feel {error} tired walking,I feel tired after walking
+U0453,P023,Broca,severe,shopping,anxious,phonological,want {error} go market,I want to go to the market
+U0579,P077,Global,severe,medicine,happy,morphological,call son evening,Please call my son in the evening
+U0151,P026,Broca,moderate,therapy,confused,word_finding,not feeling good today,I am not feeling good today
+U0794,P192,Conduction,severe,shopping,neutral,word_finding,Need medicine forgot morning,I forgot to take my medicine this morning
+U0588,P051,Global,mild,medicine,confused,semantic,need help breakfast,I need help with breakfast
+U0297,P051,Broca,mild,home,frustrated,dysfluency,need {error} help breakfast,I need help with breakfast
+U0853,P047,Global,mild,shopping,happy,dysfluency,not feeling good today,I am not feeling good today
+U0303,P059,Wernicke,severe,work,happy,phonological,read paragraph make sentence,I read the paragraph and made a sentence
+U0723,P064,Broca,mild,hospital,confused,dysfluency,he {error} ball again,He kicked the ball again
+U0663,P018,Conduction,moderate,work,confused,semantic,want {error} go market,I want to go to the market
+U0340,P074,Conduction,moderate,shopping,happy,semantic,doctor told rest,The doctor told me to rest
+U0520,P099,Wernicke,moderate,travel,happy,word_finding,going {error} therapy today,I am going to therapy today
+U0560,P096,Anomic,moderate,hospital,happy,word_finding,cannot remember word,I cannot remember the word
+U0757,P126,Conduction,moderate,work,frustrated,morphological,not {error} feeling good today,I am not feeling good today
+U0005,P002,Anomic,moderate,therapy,frustrated,semantic,not feeling good today,I am not feeling good today
+U0160,P003,Broca,severe,travel,anxious,word_finding,need help breakfast,I need help with breakfast
+U0328,P186,Anomic,severe,family,neutral,phonological,need {error} help breakfast,I need help with breakfast
+U0470,P020,Broca,moderate,work,frustrated,morphological,going therapy today,I am going to therapy today
+U0149,P082,Conduction,severe,home,tired,word_finding,speech better before,My speech is better than before
+U0512,P035,Conduction,severe,medicine,frustrated,word_finding,wife come hospital tomorrow,My wife will come to the hospital tomorrow
+U0415,P116,Wernicke,mild,school,confused,morphological,need {error} help breakfast,I need help with breakfast
+U0026,P169,Global,severe,shopping,frustrated,dysfluency,going {error} therapy today,I am going to therapy today
+U0125,P079,Anomic,moderate,hospital,happy,word_finding,need help breakfast,I need help with breakfast
+U0309,P124,Anomic,mild,school,anxious,semantic,feel {error} tired walking,I feel tired after walking
+U0547,P191,Conduction,severe,hospital,frustrated,neologism,going {error} therapy today,I am going to therapy today
+U0167,P174,Global,moderate,hospital,happy,word_finding,read paragraph make sentence,I read the paragraph and made a sentence
+U0924,P129,Global,moderate,home,neutral,morphological,call son evening,Please call my son in the evening
+U0460,P004,Broca,moderate,food,anxious,semantic,call {error} son evening,Please call my son in the evening
+U0901,P060,Global,moderate,medicine,happy,semantic,feel tired walking,I feel tired after walking
+U0808,P163,Anomic,severe,home,anxious,word_finding,not {error} feeling good today,I am not feeling good today
+U0353,P058,Conduction,mild,food,happy,word_finding,call {error} son evening,Please call my son in the evening
+U0788,P013,Broca,mild,family,confused,semantic,want drink water,I want to drink water
+U0828,P144,Wernicke,severe,school,anxious,word_finding,want {error} go market,I want to go to the market
+U0036,P114,Global,mild,hospital,frustrated,dysfluency,not {error} feeling good today,I am not feeling good today
+U0725,P159,Global,moderate,travel,frustrated,morphological,want drink water,I want to drink water
+U0576,P010,Broca,moderate,food,frustrated,semantic,cannot remember word,I cannot remember the word
+U0211,P084,Anomic,mild,shopping,neutral,dysfluency,wife come hospital tomorrow,My wife will come to the hospital tomorrow
+U0189,P030,Global,severe,family,happy,word_finding,he ball again,He kicked the ball again
+U0379,P081,Conduction,mild,school,frustrated,semantic,Want um daughter school pick,I want to pick up my daughter from school
+U0815,P063,Anomic,severe,work,neutral,neologism,Need medicine forgot morning,I forgot to take my medicine this morning
+U0452,P055,Conduction,severe,travel,frustrated,word_finding,speech {error} better before,My speech is better than before
+U0130,P114,Global,moderate,travel,neutral,neologism,want {error} go market,I want to go to the market
+U0589,P105,Conduction,mild,travel,anxious,semantic,call {error} son evening,Please call my son in the evening
+U0325,P157,Conduction,severe,medicine,neutral,word_finding,he ball again,He kicked the ball again
+U0043,P031,Global,mild,work,neutral,dysfluency,want {error} go market,I want to go to the market
+U0120,P170,Global,mild,therapy,neutral,semantic,Need {error} medicine forgot morning,I forgot to take my medicine this morning
+U0244,P156,Anomic,mild,school,neutral,morphological,cannot {error} remember word,I cannot remember the word
+U0166,P076,Conduction,mild,therapy,frustrated,neologism,read paragraph make sentence,I read the paragraph and made a sentence
+U0158,P078,Broca,mild,shopping,tired,morphological,feel tired walking,I feel tired after walking
+U0683,P085,Conduction,moderate,family,tired,phonological,read paragraph make sentence,I read the paragraph and made a sentence
+U0881,P191,Anomic,severe,food,neutral,dysfluency,Want {error} um daughter school pick,I want to pick up my daughter from school
+U0726,P196,Wernicke,severe,therapy,neutral,dysfluency,want {error} go market,I want to go to the market
+U0936,P047,Anomic,mild,therapy,tired,dysfluency,not feeling good today,I am not feeling good today
+U0187,P017,Global,severe,medicine,happy,neologism,wife come hospital tomorrow,My wife will come to the hospital tomorrow
+U0293,P111,Conduction,moderate,home,happy,neologism,wife come hospital tomorrow,My wife will come to the hospital tomorrow
+U0549,P041,Conduction,mild,food,tired,neologism,Need medicine forgot morning,I forgot to take my medicine this morning
+U0729,P081,Wernicke,moderate,work,neutral,phonological,read {error} paragraph make sentence,I read the paragraph and made a sentence
+U0165,P139,Anomic,mild,school,happy,neologism,want go market,I want to go to the market
+U0940,P122,Conduction,moderate,school,frustrated,dysfluency,read {error} paragraph make sentence,I read the paragraph and made a sentence
+U0171,P119,Conduction,mild,therapy,neutral,word_finding,want {error} go market,I want to go to the market
+U0467,P036,Anomic,severe,food,confused,phonological,read {error} paragraph make sentence,I read the paragraph and made a sentence
+U0292,P127,Anomic,severe,home,neutral,word_finding,need help breakfast,I need help with breakfast
+U0909,P030,Global,mild,travel,frustrated,dysfluency,need help breakfast,I need help with breakfast
+U0865,P077,Conduction,mild,therapy,confused,phonological,want {error} drink water,I want to drink water
+U0049,P171,Broca,mild,school,neutral,dysfluency,he {error} ball again,He kicked the ball again
+U0789,P126,Broca,moderate,food,confused,phonological,want go market,I want to go to the market
+U0872,P156,Global,severe,medicine,frustrated,neologism,he {error} ball again,He kicked the ball again
+U0381,P099,Broca,severe,medicine,neutral,word_finding,not {error} feeling good today,I am not feeling good today
+U0496,P111,Broca,moderate,shopping,frustrated,word_finding,he {error} ball again,He kicked the ball again
+U0233,P106,Conduction,severe,school,confused,word_finding,want drink water,I want to drink water
+U0267,P030,Global,moderate,food,neutral,word_finding,Want {error} um daughter school pick,I want to pick up my daughter from school
+U0819,P194,Broca,mild,work,frustrated,phonological,read {error} paragraph make sentence,I read the paragraph and made a sentence
+U0176,P176,Anomic,mild,shopping,anxious,dysfluency,want drink water,I want to drink water
+U0314,P144,Global,severe,work,frustrated,neologism,read {error} paragraph make sentence,I read the paragraph and made a sentence
+U0985,P012,Global,mild,therapy,neutral,word_finding,Need {error} medicine forgot morning,I forgot to take my medicine this morning
+U0854,P083,Global,severe,family,happy,phonological,going {error} therapy today,I am going to therapy today
+U0581,P104,Wernicke,mild,home,tired,semantic,Want {error} um daughter school pick,I want to pick up my daughter from school
+U0312,P198,Anomic,severe,hospital,anxious,semantic,not {error} feeling good today,I am not feeling good today
+U0877,P073,Global,severe,medicine,neutral,phonological,call {error} son evening,Please call my son in the evening
+U0456,P133,Conduction,moderate,home,frustrated,dysfluency,need {error} help breakfast,I need help with breakfast
+U0562,P039,Global,moderate,medicine,confused,semantic,cannot remember word,I cannot remember the word
+U0543,P125,Wernicke,moderate,shopping,frustrated,dysfluency,need help breakfast,I need help with breakfast
+U0866,P073,Global,severe,food,frustrated,word_finding,need help breakfast,I need help with breakfast
+U0682,P039,Broca,severe,family,happy,semantic,wife {error} come hospital tomorrow,My wife will come to the hospital tomorrow
+U0608,P191,Conduction,mild,food,tired,phonological,speech {error} better before,My speech is better than before
+U0898,P101,Global,severe,travel,tired,word_finding,wife come hospital tomorrow,My wife will come to the hospital tomorrow
+U0335,P134,Global,moderate,hospital,tired,phonological,going therapy today,I am going to therapy today
+U0806,P188,Broca,moderate,medicine,happy,dysfluency,not {error} feeling good today,I am not feeling good today
+U0662,P085,Wernicke,mild,school,tired,semantic,want drink water,I want to drink water
+U0672,P119,Anomic,severe,home,confused,dysfluency,cannot {error} remember word,I cannot remember the word
+U0352,P107,Wernicke,severe,travel,frustrated,semantic,doctor {error} told rest,The doctor told me to rest
+U0593,P174,Broca,mild,home,frustrated,morphological,want drink water,I want to drink water
+U0422,P109,Wernicke,severe,therapy,happy,morphological,wife come hospital tomorrow,My wife will come to the hospital tomorrow
+U0953,P046,Wernicke,severe,shopping,frustrated,phonological,going therapy today,I am going to therapy today
+U0848,P165,Global,mild,travel,happy,word_finding,want go market,I want to go to the market
+U0533,P171,Global,moderate,work,frustrated,phonological,Need medicine forgot morning,I forgot to take my medicine this morning
+U0238,P073,Global,mild,shopping,neutral,semantic,Need {error} medicine forgot morning,I forgot to take my medicine this morning
+U0822,P193,Wernicke,severe,home,happy,dysfluency,call son evening,Please call my son in the evening
+U0023,P096,Global,mild,work,anxious,semantic,not feeling good today,I am not feeling good today
+U0954,P166,Conduction,mild,work,confused,phonological,going {error} therapy today,I am going to therapy today
+U0194,P172,Conduction,severe,home,anxious,morphological,Need {error} medicine forgot morning,I forgot to take my medicine this morning
+U0299,P084,Conduction,severe,school,tired,dysfluency,want {error} go market,I want to go to the market
+U0022,P028,Global,severe,family,frustrated,word_finding,he {error} ball again,He kicked the ball again
+U0661,P075,Wernicke,severe,work,happy,phonological,speech {error} better before,My speech is better than before
+U0920,P003,Conduction,severe,shopping,frustrated,word_finding,Need {error} medicine forgot morning,I forgot to take my medicine this morning
+U0455,P154,Broca,severe,school,frustrated,dysfluency,read {error} paragraph make sentence,I read the paragraph and made a sentence

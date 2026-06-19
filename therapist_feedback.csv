@@ -1,0 +1,1001 @@
+sample_id,correctness,grammaticality,semantic_fidelity,therapist_comment
+U0001,5,4,3,clinically useful
+U0002,5,4,4,acceptable
+U0003,4,4,5,clinically useful
+U0004,4,5,3,acceptable
+U0005,3,5,3,clinically useful
+U0006,3,4,4,needs verification
+U0007,3,3,5,needs verification
+U0008,5,4,3,acceptable
+U0009,4,3,3,needs verification
+U0010,4,4,4,needs verification
+U0011,4,5,4,clinically useful
+U0012,3,5,3,needs verification
+U0013,4,5,4,needs verification
+U0014,5,5,3,needs verification
+U0015,3,5,5,needs verification
+U0016,5,5,5,minor semantic drift
+U0017,5,3,3,clinically useful
+U0018,3,3,3,clinically useful
+U0019,5,4,3,acceptable
+U0020,3,4,4,minor semantic drift
+U0021,4,4,3,needs verification
+U0022,3,3,3,acceptable
+U0023,5,3,3,minor semantic drift
+U0024,4,5,3,needs verification
+U0025,4,3,5,acceptable
+U0026,5,5,3,needs verification
+U0027,5,3,3,minor semantic drift
+U0028,4,3,3,minor semantic drift
+U0029,3,3,5,needs verification
+U0030,3,3,4,minor semantic drift
+U0031,5,5,5,clinically useful
+U0032,4,4,5,clinically useful
+U0033,4,5,5,acceptable
+U0034,4,3,3,acceptable
+U0035,5,3,5,minor semantic drift
+U0036,5,3,3,needs verification
+U0037,4,5,4,clinically useful
+U0038,5,5,4,minor semantic drift
+U0039,4,3,4,acceptable
+U0040,5,4,3,minor semantic drift
+U0041,4,5,3,minor semantic drift
+U0042,4,3,5,acceptable
+U0043,5,4,4,clinically useful
+U0044,5,5,4,needs verification
+U0045,3,3,4,needs verification
+U0046,3,4,3,acceptable
+U0047,3,4,5,clinically useful
+U0048,3,3,4,minor semantic drift
+U0049,5,3,3,minor semantic drift
+U0050,5,3,4,minor semantic drift
+U0051,5,3,5,acceptable
+U0052,3,4,3,acceptable
+U0053,5,4,3,acceptable
+U0054,4,3,4,acceptable
+U0055,4,4,4,minor semantic drift
+U0056,4,4,5,clinically useful
+U0057,3,5,5,acceptable
+U0058,4,4,5,acceptable
+U0059,5,3,3,needs verification
+U0060,4,5,3,clinically useful
+U0061,3,3,5,needs verification
+U0062,3,5,3,minor semantic drift
+U0063,3,5,5,minor semantic drift
+U0064,5,3,5,clinically useful
+U0065,4,3,4,clinically useful
+U0066,4,5,4,acceptable
+U0067,5,5,4,minor semantic drift
+U0068,3,5,5,acceptable
+U0069,3,5,5,needs verification
+U0070,3,3,3,clinically useful
+U0071,5,3,4,acceptable
+U0072,4,4,3,clinically useful
+U0073,3,3,4,clinically useful
+U0074,4,3,3,minor semantic drift
+U0075,5,4,4,needs verification
+U0076,4,4,5,minor semantic drift
+U0077,3,5,4,acceptable
+U0078,4,4,4,needs verification
+U0079,5,5,3,needs verification
+U0080,4,5,5,clinically useful
+U0081,4,3,5,needs verification
+U0082,5,4,4,acceptable
+U0083,5,5,3,minor semantic drift
+U0084,5,5,3,minor semantic drift
+U0085,3,4,4,minor semantic drift
+U0086,5,4,3,minor semantic drift
+U0087,4,4,5,acceptable
+U0088,4,4,4,needs verification
+U0089,3,3,3,acceptable
+U0090,4,4,3,needs verification
+U0091,4,3,4,clinically useful
+U0092,5,4,3,needs verification
+U0093,3,4,4,acceptable
+U0094,5,3,4,minor semantic drift
+U0095,5,3,4,acceptable
+U0096,5,4,3,clinically useful
+U0097,4,4,3,acceptable
+U0098,3,3,5,needs verification
+U0099,4,4,5,minor semantic drift
+U0100,3,3,3,clinically useful
+U0101,4,3,4,needs verification
+U0102,4,5,3,clinically useful
+U0103,3,3,3,needs verification
+U0104,4,4,3,minor semantic drift
+U0105,4,4,4,needs verification
+U0106,5,5,3,needs verification
+U0107,4,5,5,needs verification
+U0108,3,5,5,minor semantic drift
+U0109,3,5,5,minor semantic drift
+U0110,4,5,5,clinically useful
+U0111,3,3,4,minor semantic drift
+U0112,4,4,3,needs verification
+U0113,4,5,5,acceptable
+U0114,4,3,5,needs verification
+U0115,5,5,3,acceptable
+U0116,3,5,3,needs verification
+U0117,5,5,3,needs verification
+U0118,3,4,3,minor semantic drift
+U0119,5,5,3,clinically useful
+U0120,4,3,4,clinically useful
+U0121,5,3,5,needs verification
+U0122,5,4,4,needs verification
+U0123,4,4,5,needs verification
+U0124,5,4,3,minor semantic drift
+U0125,4,4,4,minor semantic drift
+U0126,5,5,3,needs verification
+U0127,4,4,5,needs verification
+U0128,5,4,5,acceptable
+U0129,3,3,3,acceptable
+U0130,5,4,3,needs verification
+U0131,5,5,5,acceptable
+U0132,5,4,5,acceptable
+U0133,5,4,4,minor semantic drift
+U0134,3,4,5,needs verification
+U0135,3,3,4,acceptable
+U0136,4,4,4,needs verification
+U0137,3,4,3,clinically useful
+U0138,4,5,4,clinically useful
+U0139,4,5,3,acceptable
+U0140,4,3,3,acceptable
+U0141,3,4,5,clinically useful
+U0142,4,3,5,needs verification
+U0143,3,5,4,minor semantic drift
+U0144,5,5,4,acceptable
+U0145,5,4,3,needs verification
+U0146,5,3,4,clinically useful
+U0147,5,3,4,minor semantic drift
+U0148,3,5,3,acceptable
+U0149,5,5,4,clinically useful
+U0150,5,3,4,minor semantic drift
+U0151,3,3,3,needs verification
+U0152,3,5,5,minor semantic drift
+U0153,3,5,5,acceptable
+U0154,5,4,3,minor semantic drift
+U0155,4,5,5,clinically useful
+U0156,3,3,5,minor semantic drift
+U0157,4,3,5,minor semantic drift
+U0158,5,4,4,acceptable
+U0159,4,3,3,acceptable
+U0160,5,5,3,acceptable
+U0161,4,5,3,acceptable
+U0162,3,4,4,minor semantic drift
+U0163,3,3,4,clinically useful
+U0164,3,4,3,needs verification
+U0165,3,4,3,needs verification
+U0166,5,3,3,needs verification
+U0167,4,4,5,needs verification
+U0168,3,3,4,acceptable
+U0169,3,5,5,acceptable
+U0170,3,4,4,needs verification
+U0171,5,5,5,acceptable
+U0172,3,5,5,clinically useful
+U0173,3,3,5,acceptable
+U0174,5,3,5,minor semantic drift
+U0175,3,4,3,minor semantic drift
+U0176,3,4,3,minor semantic drift
+U0177,3,5,5,minor semantic drift
+U0178,4,4,4,minor semantic drift
+U0179,3,4,5,clinically useful
+U0180,4,5,4,needs verification
+U0181,5,4,3,clinically useful
+U0182,3,3,5,clinically useful
+U0183,4,3,5,clinically useful
+U0184,3,3,5,needs verification
+U0185,4,4,4,clinically useful
+U0186,4,5,3,needs verification
+U0187,4,3,5,clinically useful
+U0188,4,5,3,needs verification
+U0189,3,3,5,clinically useful
+U0190,5,4,4,clinically useful
+U0191,4,3,3,minor semantic drift
+U0192,4,4,3,clinically useful
+U0193,3,3,3,clinically useful
+U0194,4,3,4,acceptable
+U0195,3,4,5,acceptable
+U0196,5,4,3,needs verification
+U0197,5,4,3,acceptable
+U0198,4,4,5,minor semantic drift
+U0199,5,3,3,clinically useful
+U0200,5,5,5,acceptable
+U0201,5,5,4,needs verification
+U0202,4,4,3,minor semantic drift
+U0203,3,4,4,acceptable
+U0204,4,4,3,acceptable
+U0205,4,3,5,clinically useful
+U0206,5,4,3,acceptable
+U0207,4,3,5,acceptable
+U0208,4,4,3,needs verification
+U0209,3,5,5,acceptable
+U0210,4,5,3,acceptable
+U0211,4,3,4,clinically useful
+U0212,4,4,4,needs verification
+U0213,3,5,4,needs verification
+U0214,5,3,4,clinically useful
+U0215,5,4,4,acceptable
+U0216,4,5,3,acceptable
+U0217,3,3,3,minor semantic drift
+U0218,3,4,5,needs verification
+U0219,3,3,3,minor semantic drift
+U0220,5,4,5,acceptable
+U0221,5,3,4,acceptable
+U0222,3,3,4,acceptable
+U0223,4,4,5,needs verification
+U0224,4,5,3,minor semantic drift
+U0225,5,4,3,minor semantic drift
+U0226,4,3,5,needs verification
+U0227,5,4,5,acceptable
+U0228,5,5,3,needs verification
+U0229,5,4,4,clinically useful
+U0230,5,4,3,acceptable
+U0231,4,4,5,acceptable
+U0232,4,5,3,minor semantic drift
+U0233,5,3,3,needs verification
+U0234,3,3,3,minor semantic drift
+U0235,4,4,3,needs verification
+U0236,3,4,3,clinically useful
+U0237,4,5,4,minor semantic drift
+U0238,5,3,3,minor semantic drift
+U0239,4,4,4,minor semantic drift
+U0240,4,3,3,clinically useful
+U0241,4,3,5,clinically useful
+U0242,5,5,3,minor semantic drift
+U0243,4,3,5,acceptable
+U0244,3,3,4,minor semantic drift
+U0245,4,3,4,needs verification
+U0246,4,4,3,acceptable
+U0247,4,4,3,minor semantic drift
+U0248,4,5,4,clinically useful
+U0249,3,4,4,clinically useful
+U0250,3,3,5,needs verification
+U0251,5,4,3,clinically useful
+U0252,3,4,3,clinically useful
+U0253,5,5,4,needs verification
+U0254,3,5,3,minor semantic drift
+U0255,3,3,3,acceptable
+U0256,3,5,4,minor semantic drift
+U0257,3,5,3,clinically useful
+U0258,3,5,5,needs verification
+U0259,4,4,3,minor semantic drift
+U0260,5,5,4,needs verification
+U0261,3,3,3,clinically useful
+U0262,5,4,5,clinically useful
+U0263,5,3,3,minor semantic drift
+U0264,5,5,5,needs verification
+U0265,5,4,5,minor semantic drift
+U0266,3,4,5,acceptable
+U0267,3,3,4,needs verification
+U0268,3,3,5,needs verification
+U0269,4,4,3,minor semantic drift
+U0270,4,3,3,acceptable
+U0271,5,4,4,acceptable
+U0272,4,3,4,acceptable
+U0273,3,3,5,clinically useful
+U0274,3,5,5,minor semantic drift
+U0275,3,3,3,clinically useful
+U0276,5,4,4,needs verification
+U0277,5,4,5,clinically useful
+U0278,5,4,4,clinically useful
+U0279,4,3,4,clinically useful
+U0280,5,4,5,needs verification
+U0281,3,4,5,acceptable
+U0282,3,4,3,minor semantic drift
+U0283,4,4,3,minor semantic drift
+U0284,5,5,5,needs verification
+U0285,4,3,5,acceptable
+U0286,3,4,5,acceptable
+U0287,4,5,5,needs verification
+U0288,5,3,4,clinically useful
+U0289,4,4,5,needs verification
+U0290,4,4,3,acceptable
+U0291,5,5,5,clinically useful
+U0292,5,3,4,needs verification
+U0293,5,4,4,acceptable
+U0294,3,4,5,minor semantic drift
+U0295,4,5,3,clinically useful
+U0296,5,5,5,minor semantic drift
+U0297,4,4,4,acceptable
+U0298,4,3,4,acceptable
+U0299,3,4,5,acceptable
+U0300,3,4,4,acceptable
+U0301,4,4,5,acceptable
+U0302,3,4,3,clinically useful
+U0303,4,5,5,minor semantic drift
+U0304,3,5,4,minor semantic drift
+U0305,5,3,4,acceptable
+U0306,4,3,3,needs verification
+U0307,4,3,5,needs verification
+U0308,4,4,3,clinically useful
+U0309,4,5,4,minor semantic drift
+U0310,5,4,5,clinically useful
+U0311,5,3,5,minor semantic drift
+U0312,4,3,4,minor semantic drift
+U0313,4,4,3,clinically useful
+U0314,5,5,4,minor semantic drift
+U0315,4,4,3,minor semantic drift
+U0316,5,4,5,clinically useful
+U0317,5,5,5,clinically useful
+U0318,4,4,4,needs verification
+U0319,4,4,4,acceptable
+U0320,5,3,4,acceptable
+U0321,3,5,4,minor semantic drift
+U0322,5,5,4,minor semantic drift
+U0323,5,5,5,clinically useful
+U0324,3,4,3,needs verification
+U0325,5,3,4,needs verification
+U0326,3,3,3,clinically useful
+U0327,5,3,4,acceptable
+U0328,4,5,4,clinically useful
+U0329,3,3,5,acceptable
+U0330,5,3,5,minor semantic drift
+U0331,5,5,4,minor semantic drift
+U0332,3,5,5,minor semantic drift
+U0333,4,5,4,acceptable
+U0334,4,5,5,minor semantic drift
+U0335,3,3,3,minor semantic drift
+U0336,5,3,5,acceptable
+U0337,3,3,3,needs verification
+U0338,3,5,4,needs verification
+U0339,3,3,4,needs verification
+U0340,4,3,3,clinically useful
+U0341,5,5,4,acceptable
+U0342,4,3,5,acceptable
+U0343,3,3,5,minor semantic drift
+U0344,3,5,5,minor semantic drift
+U0345,4,4,4,clinically useful
+U0346,5,3,5,needs verification
+U0347,4,5,4,needs verification
+U0348,4,5,3,needs verification
+U0349,4,4,3,acceptable
+U0350,4,4,3,needs verification
+U0351,3,5,4,acceptable
+U0352,5,5,5,needs verification
+U0353,3,4,3,needs verification
+U0354,5,4,4,acceptable
+U0355,3,4,5,minor semantic drift
+U0356,4,5,5,needs verification
+U0357,5,3,3,minor semantic drift
+U0358,4,5,5,clinically useful
+U0359,4,5,3,clinically useful
+U0360,5,4,4,acceptable
+U0361,5,4,4,needs verification
+U0362,5,5,3,clinically useful
+U0363,3,5,4,clinically useful
+U0364,5,5,4,acceptable
+U0365,3,3,5,minor semantic drift
+U0366,3,3,5,acceptable
+U0367,4,5,4,clinically useful
+U0368,3,5,3,acceptable
+U0369,3,5,4,needs verification
+U0370,3,3,5,clinically useful
+U0371,3,3,5,acceptable
+U0372,4,4,5,acceptable
+U0373,3,4,3,needs verification
+U0374,4,3,5,minor semantic drift
+U0375,3,4,4,needs verification
+U0376,5,4,3,minor semantic drift
+U0377,5,3,4,minor semantic drift
+U0378,3,5,3,acceptable
+U0379,3,3,3,acceptable
+U0380,4,4,5,acceptable
+U0381,4,3,5,needs verification
+U0382,3,3,5,needs verification
+U0383,5,4,4,minor semantic drift
+U0384,3,4,4,needs verification
+U0385,3,5,3,minor semantic drift
+U0386,5,4,3,acceptable
+U0387,4,3,3,clinically useful
+U0388,3,3,4,clinically useful
+U0389,4,5,4,acceptable
+U0390,3,4,3,minor semantic drift
+U0391,5,5,5,clinically useful
+U0392,4,5,3,acceptable
+U0393,5,4,4,acceptable
+U0394,3,4,4,clinically useful
+U0395,3,4,3,minor semantic drift
+U0396,3,5,5,clinically useful
+U0397,5,3,3,needs verification
+U0398,3,5,5,acceptable
+U0399,4,3,4,acceptable
+U0400,5,4,3,clinically useful
+U0401,5,3,3,acceptable
+U0402,4,5,3,clinically useful
+U0403,4,4,4,minor semantic drift
+U0404,3,3,3,minor semantic drift
+U0405,5,5,4,acceptable
+U0406,5,4,3,needs verification
+U0407,4,5,3,needs verification
+U0408,5,4,5,minor semantic drift
+U0409,3,4,3,clinically useful
+U0410,4,3,4,needs verification
+U0411,3,3,3,acceptable
+U0412,5,3,3,needs verification
+U0413,5,5,5,acceptable
+U0414,3,5,3,acceptable
+U0415,3,3,3,needs verification
+U0416,3,4,3,clinically useful
+U0417,4,5,5,minor semantic drift
+U0418,4,3,5,needs verification
+U0419,4,5,3,acceptable
+U0420,3,4,5,minor semantic drift
+U0421,4,5,5,clinically useful
+U0422,3,4,5,clinically useful
+U0423,4,5,4,minor semantic drift
+U0424,5,4,4,acceptable
+U0425,3,4,4,needs verification
+U0426,4,3,3,minor semantic drift
+U0427,5,3,4,minor semantic drift
+U0428,3,4,5,minor semantic drift
+U0429,3,3,5,needs verification
+U0430,5,4,3,acceptable
+U0431,4,3,4,clinically useful
+U0432,5,4,4,acceptable
+U0433,3,4,5,needs verification
+U0434,4,3,4,needs verification
+U0435,4,3,3,minor semantic drift
+U0436,4,3,5,needs verification
+U0437,5,3,5,clinically useful
+U0438,3,5,4,acceptable
+U0439,5,4,4,minor semantic drift
+U0440,3,4,5,needs verification
+U0441,4,5,5,acceptable
+U0442,3,5,4,clinically useful
+U0443,5,4,4,clinically useful
+U0444,3,4,4,minor semantic drift
+U0445,3,3,4,clinically useful
+U0446,3,3,5,clinically useful
+U0447,4,5,4,acceptable
+U0448,5,4,4,clinically useful
+U0449,5,4,5,acceptable
+U0450,3,4,5,clinically useful
+U0451,4,3,4,needs verification
+U0452,3,4,3,needs verification
+U0453,3,4,4,minor semantic drift
+U0454,4,3,5,acceptable
+U0455,4,5,5,clinically useful
+U0456,3,4,3,clinically useful
+U0457,4,4,4,minor semantic drift
+U0458,3,5,3,minor semantic drift
+U0459,5,5,3,minor semantic drift
+U0460,3,5,3,minor semantic drift
+U0461,5,5,4,clinically useful
+U0462,3,5,5,minor semantic drift
+U0463,3,5,4,clinically useful
+U0464,3,5,4,acceptable
+U0465,5,3,4,acceptable
+U0466,3,5,4,acceptable
+U0467,5,3,3,minor semantic drift
+U0468,4,5,4,needs verification
+U0469,3,5,4,clinically useful
+U0470,3,3,4,clinically useful
+U0471,4,4,5,clinically useful
+U0472,4,4,5,acceptable
+U0473,3,4,3,clinically useful
+U0474,3,5,3,acceptable
+U0475,5,3,4,clinically useful
+U0476,3,4,5,acceptable
+U0477,5,5,3,needs verification
+U0478,5,3,3,minor semantic drift
+U0479,5,5,5,needs verification
+U0480,5,5,3,acceptable
+U0481,5,4,5,needs verification
+U0482,4,4,3,clinically useful
+U0483,3,4,3,clinically useful
+U0484,3,4,4,acceptable
+U0485,5,3,4,needs verification
+U0486,4,3,4,acceptable
+U0487,4,5,4,minor semantic drift
+U0488,4,4,3,minor semantic drift
+U0489,5,3,4,minor semantic drift
+U0490,5,4,4,clinically useful
+U0491,4,3,3,needs verification
+U0492,4,5,3,needs verification
+U0493,5,3,3,needs verification
+U0494,3,3,3,needs verification
+U0495,4,5,5,needs verification
+U0496,5,3,3,acceptable
+U0497,4,3,5,minor semantic drift
+U0498,3,3,5,needs verification
+U0499,4,4,3,needs verification
+U0500,5,5,3,clinically useful
+U0501,3,4,4,acceptable
+U0502,5,3,3,clinically useful
+U0503,4,4,5,needs verification
+U0504,5,4,4,needs verification
+U0505,5,3,5,minor semantic drift
+U0506,5,5,5,acceptable
+U0507,3,3,5,clinically useful
+U0508,5,5,4,needs verification
+U0509,4,4,3,clinically useful
+U0510,3,3,4,needs verification
+U0511,4,3,5,needs verification
+U0512,4,4,4,clinically useful
+U0513,3,3,3,minor semantic drift
+U0514,4,5,4,clinically useful
+U0515,3,4,4,minor semantic drift
+U0516,3,4,4,needs verification
+U0517,4,3,3,clinically useful
+U0518,4,5,3,minor semantic drift
+U0519,5,4,3,acceptable
+U0520,3,5,5,minor semantic drift
+U0521,3,5,3,minor semantic drift
+U0522,3,4,3,clinically useful
+U0523,3,4,5,needs verification
+U0524,5,4,5,minor semantic drift
+U0525,4,4,3,acceptable
+U0526,4,4,4,clinically useful
+U0527,3,3,4,acceptable
+U0528,4,3,5,minor semantic drift
+U0529,5,3,4,minor semantic drift
+U0530,5,4,4,needs verification
+U0531,5,5,5,acceptable
+U0532,5,5,4,acceptable
+U0533,4,3,5,clinically useful
+U0534,3,5,5,acceptable
+U0535,5,5,3,minor semantic drift
+U0536,3,5,4,minor semantic drift
+U0537,5,3,4,needs verification
+U0538,3,4,3,needs verification
+U0539,4,3,3,acceptable
+U0540,5,5,5,minor semantic drift
+U0541,3,4,3,needs verification
+U0542,5,5,3,minor semantic drift
+U0543,3,4,5,clinically useful
+U0544,5,4,5,minor semantic drift
+U0545,5,4,4,minor semantic drift
+U0546,4,3,4,needs verification
+U0547,4,5,4,clinically useful
+U0548,5,4,4,acceptable
+U0549,3,3,4,needs verification
+U0550,4,4,3,needs verification
+U0551,3,3,4,clinically useful
+U0552,5,3,4,needs verification
+U0553,5,3,4,needs verification
+U0554,5,4,5,minor semantic drift
+U0555,3,4,4,minor semantic drift
+U0556,4,3,5,clinically useful
+U0557,4,5,4,needs verification
+U0558,4,4,4,needs verification
+U0559,4,3,4,needs verification
+U0560,5,3,4,acceptable
+U0561,4,4,4,minor semantic drift
+U0562,5,3,5,minor semantic drift
+U0563,5,3,5,clinically useful
+U0564,3,5,5,acceptable
+U0565,5,3,4,acceptable
+U0566,5,4,4,acceptable
+U0567,5,3,5,minor semantic drift
+U0568,4,5,3,minor semantic drift
+U0569,5,4,5,minor semantic drift
+U0570,4,3,4,clinically useful
+U0571,4,3,5,minor semantic drift
+U0572,3,3,3,acceptable
+U0573,5,4,4,acceptable
+U0574,3,4,4,acceptable
+U0575,3,5,5,minor semantic drift
+U0576,3,4,5,acceptable
+U0577,4,5,4,minor semantic drift
+U0578,5,4,3,acceptable
+U0579,3,5,5,needs verification
+U0580,3,3,5,minor semantic drift
+U0581,3,5,5,needs verification
+U0582,3,5,4,clinically useful
+U0583,4,5,5,acceptable
+U0584,4,4,4,minor semantic drift
+U0585,3,4,5,needs verification
+U0586,4,4,4,acceptable
+U0587,3,4,5,clinically useful
+U0588,4,4,5,minor semantic drift
+U0589,4,3,4,needs verification
+U0590,4,5,5,acceptable
+U0591,4,3,5,acceptable
+U0592,4,3,4,clinically useful
+U0593,4,5,3,clinically useful
+U0594,4,3,5,acceptable
+U0595,3,5,3,minor semantic drift
+U0596,4,5,3,acceptable
+U0597,3,4,5,needs verification
+U0598,5,5,5,minor semantic drift
+U0599,3,4,4,needs verification
+U0600,4,5,4,minor semantic drift
+U0601,3,4,5,needs verification
+U0602,3,4,5,minor semantic drift
+U0603,5,4,5,needs verification
+U0604,4,5,3,clinically useful
+U0605,4,5,4,acceptable
+U0606,3,4,5,acceptable
+U0607,4,3,3,minor semantic drift
+U0608,5,5,3,minor semantic drift
+U0609,3,4,3,acceptable
+U0610,4,4,3,needs verification
+U0611,3,5,5,needs verification
+U0612,4,3,4,acceptable
+U0613,4,4,5,clinically useful
+U0614,5,4,5,clinically useful
+U0615,5,5,3,minor semantic drift
+U0616,4,5,5,minor semantic drift
+U0617,5,5,4,clinically useful
+U0618,4,4,3,clinically useful
+U0619,5,5,3,minor semantic drift
+U0620,5,5,4,acceptable
+U0621,4,4,3,minor semantic drift
+U0622,4,3,3,clinically useful
+U0623,5,3,3,acceptable
+U0624,5,4,4,acceptable
+U0625,3,5,4,minor semantic drift
+U0626,3,4,5,minor semantic drift
+U0627,4,5,3,minor semantic drift
+U0628,4,4,4,clinically useful
+U0629,4,5,4,clinically useful
+U0630,5,5,5,minor semantic drift
+U0631,3,5,3,acceptable
+U0632,5,3,4,minor semantic drift
+U0633,4,5,3,minor semantic drift
+U0634,5,5,5,needs verification
+U0635,4,5,5,clinically useful
+U0636,5,5,5,needs verification
+U0637,3,3,3,minor semantic drift
+U0638,3,3,5,minor semantic drift
+U0639,3,3,4,acceptable
+U0640,4,3,3,minor semantic drift
+U0641,5,4,4,needs verification
+U0642,4,4,5,acceptable
+U0643,3,5,4,needs verification
+U0644,4,5,4,clinically useful
+U0645,4,5,4,acceptable
+U0646,5,3,3,clinically useful
+U0647,5,3,4,needs verification
+U0648,4,5,4,acceptable
+U0649,5,4,5,clinically useful
+U0650,3,3,4,needs verification
+U0651,5,4,5,needs verification
+U0652,3,5,5,minor semantic drift
+U0653,4,4,3,acceptable
+U0654,3,4,4,minor semantic drift
+U0655,3,5,4,clinically useful
+U0656,3,4,4,acceptable
+U0657,5,4,3,clinically useful
+U0658,5,4,4,acceptable
+U0659,5,5,4,clinically useful
+U0660,5,3,5,acceptable
+U0661,5,4,5,needs verification
+U0662,4,3,4,acceptable
+U0663,3,4,3,minor semantic drift
+U0664,5,5,3,minor semantic drift
+U0665,3,4,3,acceptable
+U0666,4,5,5,acceptable
+U0667,4,3,5,clinically useful
+U0668,3,5,5,acceptable
+U0669,4,5,4,minor semantic drift
+U0670,5,5,4,acceptable
+U0671,5,4,4,acceptable
+U0672,3,3,5,minor semantic drift
+U0673,5,4,3,minor semantic drift
+U0674,4,3,4,minor semantic drift
+U0675,5,5,4,minor semantic drift
+U0676,5,5,3,clinically useful
+U0677,4,5,4,acceptable
+U0678,4,4,5,acceptable
+U0679,5,4,3,acceptable
+U0680,3,3,5,acceptable
+U0681,3,4,5,acceptable
+U0682,3,3,3,clinically useful
+U0683,4,3,5,minor semantic drift
+U0684,4,5,5,minor semantic drift
+U0685,5,5,3,clinically useful
+U0686,3,4,5,clinically useful
+U0687,3,4,3,clinically useful
+U0688,4,3,3,clinically useful
+U0689,3,3,4,clinically useful
+U0690,5,4,4,acceptable
+U0691,4,4,5,clinically useful
+U0692,4,5,5,needs verification
+U0693,5,5,3,acceptable
+U0694,5,4,3,minor semantic drift
+U0695,5,4,4,clinically useful
+U0696,3,4,5,clinically useful
+U0697,3,5,3,clinically useful
+U0698,3,4,4,acceptable
+U0699,3,5,5,minor semantic drift
+U0700,4,3,4,clinically useful
+U0701,4,5,4,acceptable
+U0702,4,5,3,clinically useful
+U0703,3,3,4,needs verification
+U0704,4,4,5,acceptable
+U0705,3,4,4,minor semantic drift
+U0706,4,5,3,acceptable
+U0707,4,5,4,needs verification
+U0708,5,4,4,minor semantic drift
+U0709,4,5,4,clinically useful
+U0710,4,5,4,clinically useful
+U0711,3,3,5,acceptable
+U0712,4,4,4,needs verification
+U0713,5,3,3,minor semantic drift
+U0714,4,5,5,minor semantic drift
+U0715,5,3,3,clinically useful
+U0716,3,3,4,minor semantic drift
+U0717,4,4,4,minor semantic drift
+U0718,4,3,5,minor semantic drift
+U0719,3,3,4,clinically useful
+U0720,3,3,3,minor semantic drift
+U0721,4,3,5,minor semantic drift
+U0722,3,5,5,clinically useful
+U0723,3,4,3,clinically useful
+U0724,3,4,5,needs verification
+U0725,5,3,4,needs verification
+U0726,4,5,3,acceptable
+U0727,4,3,4,minor semantic drift
+U0728,4,4,4,needs verification
+U0729,5,4,5,acceptable
+U0730,4,4,5,acceptable
+U0731,3,5,3,minor semantic drift
+U0732,4,4,4,acceptable
+U0733,5,5,4,acceptable
+U0734,5,3,3,needs verification
+U0735,3,3,3,clinically useful
+U0736,4,3,4,needs verification
+U0737,5,3,4,minor semantic drift
+U0738,4,4,4,needs verification
+U0739,3,4,4,minor semantic drift
+U0740,3,4,5,acceptable
+U0741,4,3,4,acceptable
+U0742,5,4,3,minor semantic drift
+U0743,4,3,5,needs verification
+U0744,5,4,3,needs verification
+U0745,5,5,4,needs verification
+U0746,3,4,4,clinically useful
+U0747,5,5,3,needs verification
+U0748,5,4,4,clinically useful
+U0749,5,4,3,minor semantic drift
+U0750,4,5,4,acceptable
+U0751,3,3,4,clinically useful
+U0752,3,5,5,needs verification
+U0753,4,3,4,clinically useful
+U0754,3,3,4,needs verification
+U0755,4,3,5,clinically useful
+U0756,4,4,4,clinically useful
+U0757,3,5,4,minor semantic drift
+U0758,4,4,4,acceptable
+U0759,4,4,4,acceptable
+U0760,5,3,4,acceptable
+U0761,5,5,4,minor semantic drift
+U0762,3,3,5,acceptable
+U0763,3,5,3,needs verification
+U0764,4,4,4,needs verification
+U0765,5,5,3,needs verification
+U0766,3,3,4,clinically useful
+U0767,3,3,5,acceptable
+U0768,4,5,5,acceptable
+U0769,4,5,5,clinically useful
+U0770,4,4,3,minor semantic drift
+U0771,5,4,5,acceptable
+U0772,4,3,3,clinically useful
+U0773,4,5,5,minor semantic drift
+U0774,5,3,4,needs verification
+U0775,3,4,4,minor semantic drift
+U0776,4,5,5,acceptable
+U0777,5,4,3,clinically useful
+U0778,4,3,4,minor semantic drift
+U0779,3,4,5,minor semantic drift
+U0780,4,4,4,clinically useful
+U0781,3,3,3,acceptable
+U0782,5,4,3,acceptable
+U0783,5,4,5,needs verification
+U0784,5,4,5,clinically useful
+U0785,5,4,4,acceptable
+U0786,4,4,4,clinically useful
+U0787,4,3,4,needs verification
+U0788,3,5,5,minor semantic drift
+U0789,5,4,4,needs verification
+U0790,3,5,5,acceptable
+U0791,5,4,5,clinically useful
+U0792,3,3,5,clinically useful
+U0793,4,4,4,needs verification
+U0794,5,4,3,minor semantic drift
+U0795,5,5,3,clinically useful
+U0796,5,4,4,acceptable
+U0797,4,5,5,needs verification
+U0798,3,4,5,minor semantic drift
+U0799,4,5,3,acceptable
+U0800,4,3,3,acceptable
+U0801,5,4,3,minor semantic drift
+U0802,5,4,5,needs verification
+U0803,4,3,4,clinically useful
+U0804,4,4,5,acceptable
+U0805,5,5,5,clinically useful
+U0806,5,5,5,needs verification
+U0807,3,4,4,needs verification
+U0808,4,4,3,minor semantic drift
+U0809,4,4,3,clinically useful
+U0810,4,5,3,acceptable
+U0811,4,5,5,needs verification
+U0812,4,4,3,acceptable
+U0813,5,3,3,acceptable
+U0814,5,5,5,needs verification
+U0815,3,4,5,minor semantic drift
+U0816,3,5,5,needs verification
+U0817,5,3,4,acceptable
+U0818,5,5,5,needs verification
+U0819,5,5,3,minor semantic drift
+U0820,4,4,5,minor semantic drift
+U0821,3,4,5,minor semantic drift
+U0822,4,3,4,acceptable
+U0823,3,3,5,needs verification
+U0824,4,3,5,needs verification
+U0825,3,3,4,acceptable
+U0826,5,4,3,minor semantic drift
+U0827,4,5,3,acceptable
+U0828,5,3,5,needs verification
+U0829,5,4,4,acceptable
+U0830,4,4,5,acceptable
+U0831,5,5,5,acceptable
+U0832,4,4,5,acceptable
+U0833,4,4,5,acceptable
+U0834,4,4,5,needs verification
+U0835,4,3,3,minor semantic drift
+U0836,4,5,3,minor semantic drift
+U0837,4,4,5,clinically useful
+U0838,3,3,4,minor semantic drift
+U0839,4,3,4,acceptable
+U0840,4,5,4,minor semantic drift
+U0841,4,4,4,needs verification
+U0842,4,4,5,clinically useful
+U0843,5,4,5,acceptable
+U0844,3,3,5,clinically useful
+U0845,3,3,4,clinically useful
+U0846,5,4,4,minor semantic drift
+U0847,5,5,4,needs verification
+U0848,5,4,5,clinically useful
+U0849,3,5,5,minor semantic drift
+U0850,3,5,4,needs verification
+U0851,4,5,3,acceptable
+U0852,3,5,4,minor semantic drift
+U0853,5,3,4,clinically useful
+U0854,5,5,5,needs verification
+U0855,4,5,3,clinically useful
+U0856,5,3,5,clinically useful
+U0857,5,4,4,needs verification
+U0858,5,3,5,needs verification
+U0859,3,4,4,acceptable
+U0860,5,3,4,minor semantic drift
+U0861,4,3,3,minor semantic drift
+U0862,4,5,5,acceptable
+U0863,5,3,4,needs verification
+U0864,4,5,5,acceptable
+U0865,5,5,3,minor semantic drift
+U0866,4,5,3,needs verification
+U0867,5,3,4,acceptable
+U0868,4,5,5,acceptable
+U0869,3,4,5,minor semantic drift
+U0870,3,4,5,minor semantic drift
+U0871,5,5,3,minor semantic drift
+U0872,5,5,4,minor semantic drift
+U0873,3,5,4,clinically useful
+U0874,3,5,3,acceptable
+U0875,3,5,4,acceptable
+U0876,3,3,3,needs verification
+U0877,4,3,5,acceptable
+U0878,4,5,3,minor semantic drift
+U0879,4,3,4,acceptable
+U0880,4,3,3,minor semantic drift
+U0881,5,4,4,acceptable
+U0882,5,4,3,needs verification
+U0883,5,3,5,needs verification
+U0884,3,4,4,clinically useful
+U0885,4,5,3,clinically useful
+U0886,5,4,5,clinically useful
+U0887,5,4,4,minor semantic drift
+U0888,4,4,5,clinically useful
+U0889,5,4,3,minor semantic drift
+U0890,4,3,4,needs verification
+U0891,4,3,3,acceptable
+U0892,4,5,4,acceptable
+U0893,4,4,5,minor semantic drift
+U0894,3,3,3,minor semantic drift
+U0895,4,5,4,clinically useful
+U0896,5,4,3,clinically useful
+U0897,5,3,5,minor semantic drift
+U0898,4,3,3,needs verification
+U0899,3,3,5,minor semantic drift
+U0900,4,5,4,needs verification
+U0901,5,4,3,clinically useful
+U0902,4,4,4,minor semantic drift
+U0903,4,4,5,clinically useful
+U0904,5,4,4,clinically useful
+U0905,4,5,4,needs verification
+U0906,3,4,3,needs verification
+U0907,4,5,3,needs verification
+U0908,4,3,5,minor semantic drift
+U0909,3,5,5,clinically useful
+U0910,4,4,3,clinically useful
+U0911,4,4,4,minor semantic drift
+U0912,3,5,5,needs verification
+U0913,4,3,3,minor semantic drift
+U0914,3,4,5,needs verification
+U0915,5,5,4,acceptable
+U0916,5,4,5,needs verification
+U0917,3,4,5,needs verification
+U0918,3,3,3,clinically useful
+U0919,4,5,4,needs verification
+U0920,4,3,4,minor semantic drift
+U0921,5,3,4,needs verification
+U0922,3,3,5,clinically useful
+U0923,5,3,5,acceptable
+U0924,4,3,4,clinically useful
+U0925,5,5,4,acceptable
+U0926,3,3,5,clinically useful
+U0927,4,4,5,minor semantic drift
+U0928,3,4,4,minor semantic drift
+U0929,4,4,4,minor semantic drift
+U0930,5,5,4,clinically useful
+U0931,5,5,3,minor semantic drift
+U0932,3,5,4,needs verification
+U0933,4,4,3,acceptable
+U0934,5,4,3,needs verification
+U0935,3,5,4,needs verification
+U0936,4,5,4,acceptable
+U0937,5,3,5,acceptable
+U0938,5,3,5,minor semantic drift
+U0939,5,3,5,needs verification
+U0940,5,5,3,acceptable
+U0941,5,4,4,needs verification
+U0942,4,5,3,clinically useful
+U0943,3,3,5,clinically useful
+U0944,4,5,5,needs verification
+U0945,3,4,5,clinically useful
+U0946,3,5,4,acceptable
+U0947,3,3,4,needs verification
+U0948,3,4,3,clinically useful
+U0949,5,4,5,minor semantic drift
+U0950,5,4,5,minor semantic drift
+U0951,3,3,3,clinically useful
+U0952,3,3,3,acceptable
+U0953,3,5,4,acceptable
+U0954,4,4,3,minor semantic drift
+U0955,3,4,3,needs verification
+U0956,4,3,3,clinically useful
+U0957,3,3,4,acceptable
+U0958,4,3,4,minor semantic drift
+U0959,4,3,4,needs verification
+U0960,4,3,3,needs verification
+U0961,5,3,3,minor semantic drift
+U0962,5,5,5,acceptable
+U0963,3,3,3,needs verification
+U0964,5,5,4,clinically useful
+U0965,4,3,3,acceptable
+U0966,5,4,4,clinically useful
+U0967,5,3,4,acceptable
+U0968,3,4,4,needs verification
+U0969,3,4,4,clinically useful
+U0970,3,4,5,clinically useful
+U0971,3,5,3,needs verification
+U0972,4,3,4,clinically useful
+U0973,3,3,3,minor semantic drift
+U0974,5,3,3,minor semantic drift
+U0975,3,5,4,acceptable
+U0976,3,5,3,clinically useful
+U0977,4,5,4,minor semantic drift
+U0978,4,3,3,minor semantic drift
+U0979,5,5,3,clinically useful
+U0980,3,3,3,needs verification
+U0981,3,4,4,clinically useful
+U0982,4,5,4,acceptable
+U0983,3,4,3,needs verification
+U0984,3,5,3,needs verification
+U0985,3,5,4,minor semantic drift
+U0986,3,3,3,clinically useful
+U0987,3,3,4,acceptable
+U0988,3,4,4,needs verification
+U0989,5,4,3,acceptable
+U0990,4,4,4,clinically useful
+U0991,3,4,5,clinically useful
+U0992,5,5,5,acceptable
+U0993,4,4,5,minor semantic drift
+U0994,3,3,5,minor semantic drift
+U0995,3,3,5,acceptable
+U0996,5,3,5,needs verification
+U0997,4,5,3,minor semantic drift
+U0998,3,4,3,clinically useful
+U0999,4,5,4,clinically useful
+U1000,3,4,4,clinically useful

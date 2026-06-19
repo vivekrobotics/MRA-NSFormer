@@ -1,0 +1,201 @@
+patient_id,age,aphasia_type,severity,primary_language,frequent_words,important_people,important_places,medical_history
+P001,84,Conduction,moderate,Tamil,food|doctor|daughter|pain,wife|doctor|son,hospital|school|market,post stroke aphasia
+P002,64,Broca,mild,Hindi,home|school|medicine|therapy,husband|doctor|therapist,market|home|park,traumatic brain injury
+P003,50,Global,severe,Hindi,walk|doctor|food|therapy,brother|wife|doctor,clinic|park|market,post stroke aphasia
+P004,53,Wernicke,mild,Tamil,food|school|doctor|therapy,friend|husband|daughter,home|market|park,traumatic brain injury
+P005,40,Conduction,mild,Spanish,school|medicine|doctor|water,nurse|doctor|wife,home|hospital|clinic,stroke
+P006,35,Global,moderate,Tamil,home|daughter|therapy|food,husband|friend|doctor,hospital|park|school,progressive aphasia
+P007,43,Conduction,mild,Bengali,therapy|water|walk|home,wife|nurse|friend,home|hospital|park,traumatic brain injury
+P008,74,Conduction,mild,Spanish,walk|home|daughter|medicine,brother|wife|therapist,park|school|clinic,progressive aphasia
+P009,80,Conduction,severe,Bengali,water|daughter|pain|walk,daughter|friend|therapist,clinic|school|hospital,stroke
+P010,35,Anomic,severe,Bengali,doctor|water|walk|food,therapist|wife|daughter,market|clinic|hospital,traumatic brain injury
+P011,67,Conduction,moderate,Tamil,school|daughter|food|home,sister|nurse|wife,hospital|home|office,stroke
+P012,43,Conduction,moderate,Spanish,doctor|water|pain|home,doctor|sister|therapist,school|clinic|hospital,progressive aphasia
+P013,83,Wernicke,severe,Tamil,medicine|therapy|school|walk,husband|wife|daughter,school|hospital|clinic,progressive aphasia
+P014,62,Broca,moderate,English,home|food|walk|therapy,brother|son|wife,home|hospital|office,traumatic brain injury
+P015,53,Wernicke,mild,Bengali,water|therapy|medicine|walk,friend|wife|nurse,home|clinic|school,stroke
+P016,56,Broca,moderate,English,doctor|food|daughter|walk,therapist|wife|daughter,home|school|park,progressive aphasia
+P017,75,Anomic,severe,English,food|medicine|home|school,friend|wife|husband,office|home|hospital,post stroke aphasia
+P018,38,Broca,severe,Bengali,doctor|daughter|walk|school,wife|husband|nurse,home|office|clinic,traumatic brain injury
+P019,59,Conduction,moderate,Hindi,daughter|water|home|doctor,nurse|doctor|wife,hospital|park|home,post stroke aphasia
+P020,67,Wernicke,moderate,Tamil,doctor|home|water|pain,friend|nurse|son,office|school|hospital,traumatic brain injury
+P021,62,Conduction,mild,English,pain|food|home|walk,husband|wife|brother,market|park|office,stroke
+P022,53,Conduction,moderate,English,home|water|school|daughter,doctor|husband|nurse,hospital|market|home,stroke
+P023,37,Global,mild,Bengali,doctor|walk|daughter|therapy,friend|doctor|therapist,hospital|market|home,stroke
+P024,42,Conduction,mild,Hindi,doctor|medicine|daughter|therapy,doctor|therapist|brother,office|park|school,post stroke aphasia
+P025,56,Wernicke,mild,Hindi,daughter|water|walk|therapy,sister|daughter|friend,school|home|park,traumatic brain injury
+P026,76,Conduction,moderate,Tamil,walk|home|water|pain,friend|therapist|nurse,office|hospital|home,traumatic brain injury
+P027,43,Broca,mild,English,medicine|therapy|walk|daughter,brother|wife|husband,school|park|market,traumatic brain injury
+P028,40,Anomic,moderate,Hindi,home|doctor|medicine|walk,wife|friend|brother,school|office|home,progressive aphasia
+P029,72,Wernicke,mild,Spanish,walk|doctor|medicine|school,daughter|son|nurse,school|office|market,post stroke aphasia
+P030,37,Conduction,moderate,Tamil,pain|home|therapy|food,daughter|sister|friend,school|market|hospital,stroke
+P031,52,Conduction,moderate,English,home|food|walk|pain,nurse|daughter|wife,hospital|park|clinic,progressive aphasia
+P032,57,Conduction,mild,Bengali,therapy|food|home|daughter,doctor|nurse|sister,office|park|hospital,progressive aphasia
+P033,45,Global,mild,Spanish,daughter|home|school|walk,husband|wife|brother,home|school|park,post stroke aphasia
+P034,50,Wernicke,severe,English,medicine|food|water|school,wife|friend|daughter,office|home|hospital,progressive aphasia
+P035,42,Global,mild,English,pain|therapy|home|school,therapist|friend|daughter,office|market|hospital,traumatic brain injury
+P036,79,Global,severe,English,medicine|home|pain|doctor,son|friend|sister,office|market|home,stroke
+P037,45,Broca,mild,Spanish,school|water|home|doctor,sister|brother|son,clinic|park|hospital,post stroke aphasia
+P038,43,Broca,mild,Tamil,doctor|medicine|therapy|walk,brother|therapist|doctor,market|clinic|home,post stroke aphasia
+P039,58,Conduction,moderate,Hindi,school|pain|doctor|home,husband|wife|nurse,school|office|park,post stroke aphasia
+P040,36,Conduction,mild,English,pain|daughter|walk|school,therapist|nurse|wife,school|home|office,stroke
+P041,77,Wernicke,severe,English,pain|water|doctor|therapy,sister|doctor|therapist,hospital|home|office,traumatic brain injury
+P042,79,Conduction,moderate,Hindi,pain|home|food|doctor,nurse|husband|doctor,home|office|market,post stroke aphasia
+P043,59,Wernicke,severe,Bengali,water|therapy|daughter|walk,sister|doctor|therapist,office|park|clinic,stroke
+P044,36,Global,severe,Spanish,therapy|water|doctor|pain,son|daughter|therapist,hospital|park|market,post stroke aphasia
+P045,42,Broca,severe,English,home|water|medicine|therapy,therapist|husband|sister,hospital|office|park,traumatic brain injury
+P046,80,Conduction,severe,Hindi,daughter|food|therapy|doctor,therapist|brother|son,clinic|park|school,progressive aphasia
+P047,40,Broca,mild,Tamil,school|home|therapy|pain,son|therapist|nurse,market|office|park,progressive aphasia
+P048,51,Global,moderate,Tamil,home|walk|doctor|pain,wife|friend|sister,school|park|office,traumatic brain injury
+P049,80,Global,severe,English,therapy|home|pain|medicine,wife|sister|therapist,home|market|school,stroke
+P050,42,Anomic,severe,Spanish,medicine|pain|school|walk,therapist|doctor|friend,hospital|office|school,stroke
+P051,85,Wernicke,mild,Bengali,doctor|medicine|water|school,husband|wife|brother,home|office|market,post stroke aphasia
+P052,39,Broca,moderate,Tamil,walk|water|home|school,nurse|brother|wife,office|clinic|market,progressive aphasia
+P053,83,Conduction,severe,Tamil,school|food|daughter|doctor,friend|nurse|sister,clinic|school|hospital,stroke
+P054,77,Conduction,severe,Spanish,daughter|school|medicine|water,doctor|sister|son,park|market|home,traumatic brain injury
+P055,74,Global,severe,English,walk|pain|therapy|doctor,brother|sister|daughter,home|park|market,traumatic brain injury
+P056,36,Anomic,mild,Hindi,walk|home|daughter|doctor,sister|therapist|nurse,market|home|school,stroke
+P057,56,Conduction,mild,Tamil,medicine|pain|food|therapy,doctor|son|sister,home|market|clinic,post stroke aphasia
+P058,44,Wernicke,moderate,English,school|water|doctor|food,wife|daughter|therapist,clinic|home|park,post stroke aphasia
+P059,59,Broca,moderate,Hindi,doctor|food|water|therapy,son|daughter|husband,clinic|market|park,traumatic brain injury
+P060,66,Global,severe,Tamil,daughter|water|medicine|school,brother|sister|nurse,home|school|office,progressive aphasia
+P061,75,Wernicke,mild,Spanish,pain|daughter|therapy|doctor,sister|wife|doctor,market|school|park,stroke
+P062,75,Global,mild,Hindi,food|pain|school|doctor,husband|sister|nurse,market|school|home,stroke
+P063,64,Global,moderate,Hindi,medicine|walk|home|school,friend|doctor|nurse,hospital|park|clinic,post stroke aphasia
+P064,37,Wernicke,severe,Bengali,walk|daughter|water|medicine,nurse|son|wife,park|market|hospital,progressive aphasia
+P065,48,Global,severe,Spanish,food|water|home|school,husband|therapist|sister,clinic|school|market,post stroke aphasia
+P066,36,Wernicke,severe,English,walk|home|medicine|pain,wife|nurse|brother,office|school|market,stroke
+P067,85,Broca,severe,English,home|daughter|food|doctor,nurse|therapist|friend,clinic|park|home,stroke
+P068,64,Anomic,mild,Tamil,medicine|therapy|walk|doctor,doctor|therapist|husband,home|market|hospital,traumatic brain injury
+P069,49,Conduction,moderate,English,water|home|therapy|medicine,husband|nurse|son,office|hospital|market,progressive aphasia
+P070,45,Global,mild,Bengali,walk|school|daughter|water,wife|son|friend,hospital|market|clinic,post stroke aphasia
+P071,47,Broca,severe,Bengali,walk|water|home|medicine,nurse|daughter|therapist,school|office|hospital,stroke
+P072,78,Global,moderate,Tamil,food|pain|medicine|walk,husband|daughter|doctor,school|market|office,post stroke aphasia
+P073,35,Conduction,mild,Spanish,daughter|medicine|therapy|food,nurse|son|husband,clinic|office|hospital,post stroke aphasia
+P074,39,Broca,mild,Tamil,doctor|medicine|food|walk,doctor|husband|son,school|clinic|hospital,stroke
+P075,56,Global,mild,English,walk|home|daughter|food,brother|son|sister,home|office|school,post stroke aphasia
+P076,79,Broca,mild,English,home|medicine|water|walk,nurse|son|sister,park|home|market,stroke
+P077,53,Conduction,moderate,English,walk|doctor|therapy|pain,friend|daughter|brother,school|office|park,stroke
+P078,56,Broca,moderate,Bengali,food|therapy|daughter|medicine,daughter|son|husband,market|clinic|office,post stroke aphasia
+P079,57,Conduction,moderate,Bengali,home|school|therapy|daughter,daughter|friend|wife,hospital|market|school,post stroke aphasia
+P080,54,Global,severe,Hindi,school|home|water|pain,therapist|doctor|friend,home|market|park,traumatic brain injury
+P081,38,Wernicke,severe,Bengali,medicine|doctor|food|daughter,husband|friend|son,hospital|clinic|school,progressive aphasia
+P082,73,Anomic,severe,Bengali,food|water|doctor|school,wife|son|brother,office|home|school,traumatic brain injury
+P083,35,Wernicke,severe,Hindi,home|therapy|pain|walk,therapist|nurse|husband,school|clinic|home,post stroke aphasia
+P084,35,Broca,moderate,English,pain|daughter|school|home,brother|husband|therapist,home|office|clinic,traumatic brain injury
+P085,53,Wernicke,mild,Spanish,school|food|therapy|daughter,husband|daughter|wife,office|hospital|home,stroke
+P086,78,Wernicke,moderate,English,food|therapy|water|pain,husband|therapist|sister,park|clinic|market,progressive aphasia
+P087,80,Broca,mild,Hindi,school|therapy|pain|water,nurse|therapist|sister,market|school|clinic,stroke
+P088,83,Global,severe,Hindi,pain|water|school|home,husband|daughter|doctor,office|clinic|market,progressive aphasia
+P089,48,Broca,moderate,Bengali,daughter|school|doctor|home,sister|therapist|brother,market|school|clinic,post stroke aphasia
+P090,80,Anomic,severe,Tamil,home|walk|water|pain,nurse|daughter|husband,clinic|office|school,traumatic brain injury
+P091,60,Wernicke,moderate,Tamil,doctor|school|food|pain,sister|son|wife,office|home|hospital,progressive aphasia
+P092,68,Anomic,mild,Bengali,medicine|home|food|therapy,brother|friend|nurse,school|hospital|office,post stroke aphasia
+P093,52,Conduction,mild,Hindi,home|therapy|water|food,son|therapist|friend,hospital|market|park,stroke
+P094,85,Anomic,mild,English,daughter|walk|food|medicine,sister|husband|therapist,clinic|park|hospital,post stroke aphasia
+P095,54,Anomic,mild,Bengali,school|pain|water|medicine,doctor|friend|therapist,office|school|park,stroke
+P096,65,Global,mild,Tamil,therapy|walk|pain|home,husband|sister|brother,park|school|hospital,stroke
+P097,55,Wernicke,moderate,Tamil,therapy|home|pain|doctor,sister|daughter|therapist,clinic|market|office,post stroke aphasia
+P098,82,Broca,moderate,Spanish,food|therapy|doctor|pain,nurse|sister|doctor,hospital|market|home,stroke
+P099,43,Wernicke,moderate,Bengali,walk|doctor|pain|daughter,nurse|son|friend,clinic|school|home,post stroke aphasia
+P100,71,Conduction,severe,Spanish,daughter|school|walk|food,sister|wife|daughter,office|park|market,progressive aphasia
+P101,36,Wernicke,mild,English,doctor|water|therapy|daughter,doctor|sister|son,school|home|hospital,stroke
+P102,45,Anomic,moderate,Tamil,school|daughter|walk|water,nurse|brother|son,school|clinic|park,traumatic brain injury
+P103,54,Conduction,severe,Tamil,school|water|therapy|pain,brother|doctor|husband,home|clinic|school,stroke
+P104,60,Global,mild,Bengali,food|home|pain|therapy,friend|daughter|son,hospital|park|school,post stroke aphasia
+P105,79,Anomic,moderate,Bengali,school|doctor|therapy|daughter,friend|nurse|brother,school|park|clinic,stroke
+P106,60,Broca,mild,Hindi,water|pain|walk|food,son|husband|brother,school|market|home,post stroke aphasia
+P107,39,Broca,severe,Spanish,doctor|home|school|pain,husband|sister|daughter,school|home|park,progressive aphasia
+P108,59,Anomic,severe,Tamil,therapy|doctor|medicine|home,doctor|son|wife,hospital|park|school,progressive aphasia
+P109,64,Broca,mild,Bengali,therapy|home|school|walk,doctor|wife|sister,office|home|market,stroke
+P110,46,Anomic,mild,Bengali,doctor|school|daughter|food,daughter|doctor|wife,school|hospital|clinic,traumatic brain injury
+P111,80,Broca,severe,Bengali,therapy|home|medicine|doctor,sister|son|nurse,park|hospital|school,stroke
+P112,73,Broca,mild,Tamil,therapy|walk|food|daughter,husband|son|daughter,school|home|park,post stroke aphasia
+P113,47,Broca,mild,English,school|walk|medicine|therapy,sister|son|therapist,hospital|market|clinic,traumatic brain injury
+P114,69,Conduction,moderate,English,therapy|walk|daughter|school,therapist|wife|daughter,school|park|hospital,stroke
+P115,59,Wernicke,moderate,Hindi,daughter|water|food|medicine,son|husband|nurse,hospital|market|school,stroke
+P116,80,Global,severe,Hindi,water|daughter|food|home,nurse|wife|therapist,clinic|park|hospital,progressive aphasia
+P117,39,Anomic,mild,Bengali,walk|home|doctor|water,husband|sister|daughter,clinic|home|market,stroke
+P118,54,Wernicke,severe,Tamil,therapy|daughter|medicine|pain,therapist|brother|doctor,clinic|office|school,traumatic brain injury
+P119,76,Broca,mild,Bengali,home|food|school|walk,therapist|daughter|nurse,park|hospital|home,traumatic brain injury
+P120,81,Anomic,moderate,Hindi,therapy|pain|medicine|food,husband|friend|nurse,market|hospital|clinic,progressive aphasia
+P121,75,Broca,mild,Tamil,daughter|therapy|medicine|food,wife|husband|friend,home|clinic|market,traumatic brain injury
+P122,50,Global,mild,Tamil,home|water|school|food,husband|friend|nurse,clinic|market|office,post stroke aphasia
+P123,53,Global,moderate,Hindi,water|home|daughter|school,nurse|friend|wife,school|office|park,progressive aphasia
+P124,83,Wernicke,moderate,English,doctor|walk|daughter|pain,doctor|sister|wife,market|park|clinic,post stroke aphasia
+P125,59,Conduction,moderate,Tamil,water|doctor|home|medicine,therapist|wife|brother,clinic|office|park,stroke
+P126,35,Global,severe,Spanish,home|doctor|pain|therapy,therapist|nurse|brother,hospital|park|market,stroke
+P127,61,Broca,mild,Tamil,walk|school|therapy|doctor,nurse|doctor|therapist,market|park|school,post stroke aphasia
+P128,79,Broca,severe,Tamil,doctor|therapy|pain|home,daughter|therapist|friend,park|office|clinic,post stroke aphasia
+P129,73,Conduction,severe,Hindi,water|therapy|school|medicine,son|friend|nurse,school|park|market,stroke
+P130,68,Wernicke,moderate,Hindi,doctor|water|pain|home,sister|nurse|doctor,park|school|home,stroke
+P131,75,Global,moderate,Hindi,water|therapy|doctor|food,doctor|daughter|wife,office|school|home,stroke
+P132,39,Conduction,severe,Tamil,water|doctor|school|daughter,therapist|wife|sister,clinic|school|office,stroke
+P133,63,Global,mild,Hindi,therapy|medicine|school|doctor,husband|doctor|nurse,school|park|market,stroke
+P134,75,Wernicke,mild,Spanish,daughter|doctor|walk|school,son|therapist|daughter,market|clinic|school,progressive aphasia
+P135,78,Broca,mild,English,water|medicine|pain|home,husband|sister|daughter,school|market|park,post stroke aphasia
+P136,66,Conduction,moderate,Bengali,doctor|food|pain|home,therapist|friend|husband,hospital|park|school,progressive aphasia
+P137,74,Broca,moderate,Spanish,daughter|medicine|home|doctor,nurse|wife|daughter,market|home|office,post stroke aphasia
+P138,79,Wernicke,moderate,Tamil,walk|home|doctor|food,husband|daughter|therapist,home|park|hospital,stroke
+P139,82,Anomic,severe,Tamil,therapy|home|doctor|food,friend|son|therapist,school|office|home,progressive aphasia
+P140,53,Global,mild,Hindi,pain|walk|medicine|daughter,brother|son|doctor,office|park|market,progressive aphasia
+P141,45,Conduction,mild,Tamil,pain|therapy|walk|daughter,wife|son|sister,school|park|home,traumatic brain injury
+P142,55,Conduction,moderate,Hindi,water|home|daughter|food,wife|sister|brother,home|park|hospital,traumatic brain injury
+P143,71,Global,mild,Spanish,doctor|walk|pain|home,husband|friend|doctor,home|hospital|office,stroke
+P144,40,Anomic,severe,Bengali,therapy|daughter|food|pain,therapist|nurse|daughter,hospital|home|market,traumatic brain injury
+P145,59,Conduction,moderate,Spanish,school|pain|therapy|medicine,nurse|daughter|brother,hospital|clinic|office,traumatic brain injury
+P146,66,Conduction,mild,Bengali,water|school|medicine|walk,therapist|doctor|son,hospital|park|market,progressive aphasia
+P147,75,Wernicke,moderate,Spanish,doctor|medicine|food|daughter,husband|friend|daughter,office|clinic|school,progressive aphasia
+P148,54,Wernicke,mild,Bengali,doctor|food|walk|pain,brother|therapist|nurse,school|home|market,post stroke aphasia
+P149,53,Wernicke,severe,Bengali,doctor|daughter|school|home,friend|daughter|doctor,school|park|clinic,traumatic brain injury
+P150,63,Conduction,moderate,Hindi,therapy|walk|pain|food,daughter|therapist|son,park|clinic|school,progressive aphasia
+P151,78,Wernicke,mild,English,food|home|school|medicine,son|sister|therapist,market|school|clinic,progressive aphasia
+P152,50,Broca,mild,Hindi,doctor|home|water|food,friend|wife|nurse,office|park|home,progressive aphasia
+P153,76,Conduction,moderate,Tamil,food|medicine|daughter|pain,son|friend|brother,park|office|market,traumatic brain injury
+P154,36,Global,severe,Bengali,home|water|daughter|doctor,friend|wife|nurse,school|park|office,post stroke aphasia
+P155,71,Wernicke,mild,Spanish,daughter|pain|school|therapy,daughter|nurse|brother,home|market|park,stroke
+P156,83,Wernicke,severe,English,school|walk|medicine|water,brother|therapist|son,home|clinic|market,traumatic brain injury
+P157,76,Wernicke,mild,Bengali,water|medicine|daughter|pain,sister|doctor|therapist,market|clinic|school,stroke
+P158,50,Anomic,mild,Bengali,water|pain|home|daughter,friend|brother|therapist,market|hospital|office,traumatic brain injury
+P159,79,Broca,severe,English,therapy|medicine|walk|daughter,doctor|husband|wife,market|office|clinic,post stroke aphasia
+P160,52,Wernicke,severe,Bengali,doctor|daughter|water|school,nurse|wife|friend,school|home|hospital,progressive aphasia
+P161,79,Wernicke,severe,Hindi,daughter|water|therapy|food,therapist|sister|wife,school|clinic|hospital,progressive aphasia
+P162,59,Broca,severe,Hindi,daughter|water|walk|pain,son|sister|nurse,home|hospital|office,post stroke aphasia
+P163,56,Anomic,mild,Hindi,water|medicine|daughter|therapy,husband|nurse|son,office|home|clinic,post stroke aphasia
+P164,72,Conduction,mild,Bengali,food|water|pain|home,son|daughter|wife,hospital|school|clinic,post stroke aphasia
+P165,82,Global,severe,Bengali,doctor|home|school|pain,daughter|sister|wife,park|clinic|office,progressive aphasia
+P166,71,Anomic,mild,Spanish,therapy|doctor|home|daughter,brother|therapist|friend,market|hospital|park,progressive aphasia
+P167,68,Wernicke,moderate,English,water|doctor|food|pain,son|friend|sister,park|clinic|home,traumatic brain injury
+P168,71,Broca,mild,Spanish,pain|home|medicine|therapy,sister|wife|brother,school|market|park,stroke
+P169,60,Broca,severe,Hindi,medicine|doctor|food|daughter,sister|daughter|brother,clinic|park|market,traumatic brain injury
+P170,46,Broca,moderate,Hindi,pain|food|medicine|therapy,brother|nurse|wife,hospital|home|office,traumatic brain injury
+P171,69,Broca,moderate,Spanish,home|water|pain|daughter,daughter|nurse|husband,hospital|park|market,stroke
+P172,64,Global,moderate,English,food|medicine|home|school,doctor|therapist|son,home|hospital|clinic,progressive aphasia
+P173,57,Broca,mild,Tamil,home|therapy|daughter|water,sister|wife|nurse,home|school|office,traumatic brain injury
+P174,84,Anomic,mild,Tamil,doctor|food|water|school,nurse|wife|doctor,home|school|park,traumatic brain injury
+P175,43,Anomic,severe,Tamil,medicine|food|therapy|walk,husband|doctor|daughter,clinic|school|park,post stroke aphasia
+P176,37,Wernicke,severe,Hindi,home|water|daughter|therapy,brother|sister|friend,office|park|clinic,post stroke aphasia
+P177,83,Conduction,severe,Tamil,school|daughter|pain|doctor,daughter|wife|sister,hospital|market|home,traumatic brain injury
+P178,38,Anomic,moderate,Bengali,medicine|doctor|home|school,doctor|brother|son,office|school|clinic,traumatic brain injury
+P179,81,Global,mild,Hindi,water|daughter|walk|food,husband|nurse|friend,school|park|home,traumatic brain injury
+P180,47,Global,severe,Hindi,therapy|daughter|school|walk,daughter|doctor|husband,clinic|school|home,traumatic brain injury
+P181,40,Broca,moderate,Tamil,pain|water|therapy|daughter,therapist|nurse|brother,home|market|school,stroke
+P182,54,Broca,moderate,Spanish,water|food|doctor|daughter,therapist|daughter|wife,home|office|park,post stroke aphasia
+P183,48,Anomic,moderate,Spanish,walk|daughter|doctor|pain,doctor|brother|therapist,hospital|office|home,stroke
+P184,77,Broca,severe,Bengali,school|food|pain|home,therapist|sister|friend,clinic|park|hospital,traumatic brain injury
+P185,72,Conduction,mild,English,school|daughter|medicine|water,husband|friend|brother,home|office|market,post stroke aphasia
+P186,54,Conduction,mild,Bengali,school|medicine|walk|daughter,nurse|sister|doctor,office|market|hospital,post stroke aphasia
+P187,63,Broca,moderate,English,home|doctor|medicine|daughter,friend|doctor|wife,hospital|home|market,stroke
+P188,85,Wernicke,severe,Tamil,home|pain|daughter|walk,brother|sister|nurse,market|school|park,post stroke aphasia
+P189,48,Wernicke,mild,Hindi,walk|therapy|medicine|doctor,sister|brother|doctor,hospital|clinic|office,post stroke aphasia
+P190,70,Broca,mild,Hindi,medicine|pain|therapy|school,daughter|wife|doctor,clinic|hospital|home,traumatic brain injury
+P191,48,Global,mild,English,food|walk|pain|medicine,sister|doctor|wife,school|market|hospital,post stroke aphasia
+P192,38,Broca,moderate,Hindi,water|school|walk|medicine,sister|son|nurse,park|hospital|market,traumatic brain injury
+P193,63,Wernicke,moderate,Spanish,therapy|doctor|school|walk,husband|nurse|therapist,clinic|school|home,progressive aphasia
+P194,46,Conduction,mild,Hindi,therapy|home|school|food,doctor|daughter|friend,clinic|office|school,traumatic brain injury
+P195,39,Wernicke,mild,Tamil,therapy|home|doctor|medicine,sister|wife|daughter,market|home|school,progressive aphasia
+P196,36,Broca,mild,English,school|therapy|daughter|walk,wife|daughter|sister,office|home|market,post stroke aphasia
+P197,80,Broca,mild,Hindi,home|walk|school|pain,therapist|brother|wife,clinic|home|market,post stroke aphasia
+P198,75,Global,mild,English,medicine|daughter|water|walk,sister|nurse|wife,home|clinic|office,traumatic brain injury
+P199,62,Conduction,mild,Spanish,water|therapy|doctor|food,son|brother|wife,home|clinic|office,post stroke aphasia
+P200,57,Broca,severe,Spanish,daughter|food|walk|medicine,friend|wife|sister,school|market|hospital,traumatic brain injury
